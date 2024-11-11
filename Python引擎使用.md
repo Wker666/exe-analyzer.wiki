@@ -255,7 +255,6 @@ def bp_callback(dbg: int, bp: Dict, ctx: Dict) -> int:...
 ```
 
 #### 参数
-{'address': 140703075013824, 'one_time': False, 'type': 0, 'accessType': 3, 'length': 8, 'originalByte': 72, 'index': 32767, 'oldProtection': 4043623616}
 
 * dbg： 调试器对象，通过调试器对象可以调用DbgModule中的方法
 * bp： 断点信息
